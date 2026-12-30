@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ulekraya sambal nusantara</title>
+<meta name="claude:search" content="Website perusahaan sambal fiktif Ulekraya dalam Bahasa Indonesia. Pengunjung meracik sambal di cobek, menyaring produk menurut tingkat pedas, menyusun daftar pesanan, membaca profil, dan melihat lowongan. Bergaya ilustrasi merah cabai dan merah muda. Contoh company profile, landing page makanan.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Paytone+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#230a0c);--ink:light-dark(#3a0d10,#ffe9e4);--red:light-dark(#d3261a,#a81b14);--pink:light-dark(#ffc9cf,#4a1420);--green:light-dark(#176437,#8fdc9c);--card:light-dark(#fff,#34101a);--line:light-dark(#3a0d1033,#ffe9e440)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3{font-family:"Paytone One",Figtree,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:23px}p{margin:10px 0;max-width:62ch}a{color:inherit}
+button{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:24px;border:2px solid currentColor;background:none;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}.row{display:flex;flex-wrap:wrap;gap:8px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:var(--red);color:#fff;padding:14px max(5vw,16px) clamp(32px,4vw,56px)}
+.note{margin:0 0 6px;font-size:15px;max-width:none}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px 24px}nav b{font:400 25px "Paytone One",sans-serif;margin-right:auto}nav a{padding:10px 0;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+.mix{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px 56px;align-items:center;padding-top:clamp(18px,3vw,36px)}
+#cobek{display:block;width:100%;max-height:500px}
+.hero :focus-visible{outline-color:#fff}.hero button[aria-pressed=true]{background:#fff;color:#a81b14;border-color:#fff}
+#go{background:#ffd23e;color:#3a0d10;border-color:#ffd23e;padding:12px 28px;font-size:18px}
+#res{min-height:104px;margin-top:18px}#res strong{font:400 24px/1.15 "Paytone One",sans-serif;display:block}
+#pes{transform-origin:470px 250px}.grind #pes{animation:g .32s ease-in-out 5 alternate}.grind #isi{animation:s .16s linear 10 alternate}
+@keyframes g{from{transform:translate(0,0)}to{transform:translate(-110px,34px) rotate(-9deg)}}@keyframes s{from{transform:translateX(-5px)}to{transform:translateX(5px)}}
+@media(max-width:800px){.mix{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><div class="in">
+<p class="note">Ulekraya adalah perusahaan fiktif. Semua nama, angka, harga, dan lowongan di sini hanya contoh.</p>
+<nav aria-label="Utama"><b>Ulekraya</b><a href="#produk">Produk</a><a href="#profil">Profil</a><a href="#karier">Karier</a><a href="#kontak">Kontak</a></nav>
+<div class="mix"><div class="kiri"><h1>Sambal nusantara dengan rasa ulekan rumah</h1>
+<p>Racik sendiri di cobek kami. Pilih bahan, ulek, dan temukan sambal yang paling mendekati seleramu.</p>
+<div class="row" id="bahan" style="margin:18px 0"></div><div class="row act"><button id="go">Ulek sekarang</button><button id="nol">Kosongkan</button></div><div id="res" aria-live="polite"></div></div>
+<svg id="cobek" viewBox="30 36 590 460" role="img" aria-label="Cobek batu berisi bahan pilihan">
+<defs><linearGradient id="bt" x1="0" x2="1"><stop stop-color="#7b7480"/><stop offset="1" stop-color="#3f3844"/></linearGradient><linearGradient id="dl" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#3a333f"/><stop offset="1" stop-color="#675f6d"/></linearGradient><linearGradient id="ky" x1="0" x2="1"><stop stop-color="#a99fae"/><stop offset="1" stop-color="#665c6c"/></linearGradient></defs>
+<path d="M40 300C90 210 210 160 340 172S600 240 610 330 500 480 320 484 0 400 40 300z" fill="#1f7a43"/><path d="M52 318C200 300 420 300 604 332M190 206C230 250 250 280 262 306M400 178C390 230 380 270 372 302M140 440C190 390 215 350 226 312M470 456C440 400 420 350 412 312" stroke="#4fae6b" stroke-width="5" fill="none"/>
+<ellipse cx="322" cy="434" rx="190" ry="30" fill="#0f4a27"/><path d="M78 240C84 350 160 432 236 440h168c76-8 152-90 158-200z" fill="url(#bt)"/><path d="M98 292c22 84 84 132 140 148h40C200 420 140 370 118 290z" fill="#fff" opacity=".12"/>
+<ellipse cx="320" cy="240" rx="242" ry="96" fill="#8f8794"/><ellipse cx="320" cy="244" rx="212" ry="78" fill="url(#dl)"/>
+<g id="isi"></g><g id="pes"><path d="M440 268c-22-14-26-34-12-52L548 62c16-20 44-22 60-6s14 42-6 56L484 262c-14 16-30 16-44 6z" fill="url(#ky)"/><path d="M446 226L566 74" stroke="#fff" stroke-width="9" opacity=".25" stroke-linecap="round"/></g></svg>
+</div></div></header>
+
+<style>
+#produk{background:var(--pink)}
+.bar{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center;margin:18px 0 26px}
+#rak{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.pr{display:flex;flex-direction:column}.pr svg{width:100%;height:230px;display:block}.pr .t{background:var(--card);border-radius:0 0 18px 18px;border-top:14px solid #9c5a2e;padding:20px;flex:1;display:flex;flex-direction:column}
+.pr.hit .t{outline:4px solid var(--red)}.heat{display:flex;gap:4px;align-items:center;font-size:15px;margin-top:8px}.heat i{width:20px;height:9px;border-radius:5px;background:var(--line)}.heat i.on{background:#e2382a}.heat span{margin-left:6px}
+.buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px}.buy b{font-size:19px}.q{display:flex;align-items:center;gap:10px}.q button{width:44px;padding:0;font-size:22px;border-radius:50%}
+#cart{background:#176437;color:#fff;border-radius:18px;padding:22px 26px;margin-top:32px;display:flex;flex-wrap:wrap;gap:14px 40px;align-items:center;justify-content:space-between}#cart p{margin:4px 0 0}#tot{font:400 30px "Paytone One",sans-serif}
+@media(max-width:900px){#rak{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#rak{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="produk"><div class="in"><h2>Enam sambal, dari ramah sampai nendang</h2>
+<div class="bar"><div class="row" id="pedas" role="group" aria-label="Saring tingkat pedas"></div><span id="n" aria-live="polite"></span></div><div id="rak"></div>
+<div id="cart"><div style="flex:1 1 320px"><h3>Daftar pesanan</h3><p id="isiCart" aria-live="polite"></p></div><span id="tot"></span><button id="salin">Salin pesanan</button></div></div></section>
+
+<style>
+.pf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 64px}
+.fig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:36px 0 48px;padding:26px 0;border-block:2px solid var(--line)}.fig b{display:block;font:400 clamp(34px,5vw,60px)/1 "Paytone One",sans-serif;color:light-dark(#d3261a,#ff8f7d);margin-bottom:6px}
+.st{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}#step{background:var(--pink);border-radius:18px;padding:26px 30px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:center;min-height:200px}#step svg{width:100%}
+@media(max-width:700px){.pf{grid-template-columns:minmax(0,1fr)}.fig{grid-template-columns:repeat(2,minmax(0,1fr))}#step{grid-template-columns:minmax(0,1fr)}#step svg{width:110px}}
+</style>
+<section class="band" id="profil"><div class="in"><div class="pf"><h2>Dapur kecil yang tumbuh bersama petani cabai</h2><div><p style="margin-top:0">Ulekraya bermula dari satu dapur di Yogyakarta dan pesanan tetangga. Kini kami memasak enam varian dalam panci kecil, supaya tekstur ulekannya tetap terasa.</p><p>Kami membeli cabai langsung dari kelompok tani, menuliskan semua bahan di label, dan memasak sesuai pesanan.</p></div></div>
+<div class="fig"><div><b>2019</b>tahun berdiri</div><div><b>48</b>orang di tim</div><div><b>120</b>petani mitra</div><div><b>12</b>kota pengiriman</div></div>
+<h3>Dari kebun ke botol dalam tiga hari</h3><div class="st" id="tabs"></div><div id="step" aria-live="polite"></div></div></section>
+
+<style>
+#karier{background:#176437;color:#fff}#karier :focus-visible{outline-color:#ffd23e}#karier button[aria-pressed=true]{background:#ffd23e;color:#3a0d10;border-color:#ffd23e}
+.job{border-top:2px solid #ffffff55}.job:last-child{border-bottom:2px solid #ffffff55}.job summary{display:grid;grid-template-columns:minmax(0,1fr) 170px 24px;gap:4px 20px;align-items:center;padding:20px 0;cursor:pointer;list-style:none}.job summary::-webkit-details-marker{display:none}.job summary::after{content:"+";font-size:28px;line-height:1}.job[open] summary::after{content:"–"}.job summary:hover h3{color:#ffd23e}
+.job ul{margin:0;padding:0 0 24px 20px}
+@media(max-width:600px){.job summary{grid-template-columns:minmax(0,1fr) 24px}.job summary span{grid-row:2}}
+</style>
+<section class="band" id="karier"><div class="in"><h2>Ikut memasak bersama kami</h2><p>Pilih bidang, lalu buka lowongannya untuk melihat tugas utama.</p><div class="row" id="bid" style="margin:20px 0 26px"></div><div id="jobs"></div><p style="margin-top:22px">Kirim CV dan posisi yang dituju ke <b>karier@ulekraya.example</b>.</p></div></section>
+
+<style>
+footer{background:var(--red);color:#fff}.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px 40px}.ft p{margin:6px 0 0;overflow-wrap:anywhere}@media(max-width:760px){.ft{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" id="kontak"><div class="in ft"><h2>Mari makan enak bersama</h2><div><b>Pesanan dan kemitraan</b><p>halo@ulekraya.example</p><p>0274 555 0142</p></div><div><b>Dapur</b><p>Jalan Contoh 12, Yogyakarta</p><p>Senin–Jumat, 08.00–16.00</p></div><div><b>Jelajahi</b><p><a href="#produk">Produk</a></p><p><a href="#profil">Profil</a></p><p><a href="#karier">Karier</a></p></div></div></footer>
+
+<a id="mini" href="#cart" hidden><span id="mi"></span><b>Lihat pesanan</b></a>
+<style>
+#mini{display:none}
+/* Versi HP */
+@media(max-width:640px){
+body{font-size:16px}.band{padding:38px 16px}h1{font-size:32px}h2{font-size:28px}h3{font-size:20px}button{font-size:15px;padding:8px 6px}
+.hero{padding:10px 16px 30px}.note{font-size:13px;line-height:1.4;margin:0}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:8px}nav b{grid-column:1/-1;font-size:27px;margin:0}nav a{text-align:center;padding:11px 0;border-top:1px solid #ffffff66;border-bottom:1px solid #ffffff66}
+.mix{gap:0;padding-top:20px}.kiri{display:contents}#cobek{order:1;max-height:264px;margin:10px 0 14px}#bahan,.act,#res{order:2}
+#bahan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 12px!important}#bahan button{font-size:14px;padding:6px 2px}
+.act{display:grid;grid-template-columns:2fr 1fr}#go{padding:12px;font-size:17px}#res{min-height:88px;margin-top:16px}#res strong{font-size:21px}#res a{display:inline-block;padding:4px 0;font-weight:700}
+.bar{margin:16px 0 18px;gap:10px}#pedas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}
+#rak{gap:12px}.pr{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;background:var(--card);border-radius:18px;padding:14px 14px 14px 10px;gap:12px}.pr svg{height:auto}.pr .t{background:none;border:0;padding:0;border-radius:0}.pr.hit{outline:4px solid var(--red)}.pr.hit .t{outline:0}
+.pr p{margin:6px 0 0;line-height:1.4;font-size:15px}.pr .bh{display:none}.heat{margin-top:5px;font-size:14px}.heat i{width:15px}.buy{padding-top:10px;gap:6px;flex-wrap:nowrap}.buy b{font-size:17px}.q{gap:7px}
+#cart{padding:20px;margin-top:18px;scroll-margin-top:16px}#cart>div{flex:1 1 100%!important}#salin{flex:1}
+#mini:not([hidden]){display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;justify-content:space-between;align-items:center;min-height:54px;padding:8px 20px;border-radius:27px;background:#176437;color:#fff;border:2px solid #fff;text-decoration:none;box-shadow:0 4px 16px #0006}
+.pf{gap:12px}.fig{margin:24px 0 32px;padding:22px 0}.fig b{font-size:38px}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}#step{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:18px;min-height:176px}#step svg{width:72px}#step p{font-size:16px!important;margin:4px 0 0}
+#bid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.job summary{padding:16px 0}
+.ft{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 20px}.ft h2,.ft div:nth-child(2){grid-column:1/-1}.ft a{display:inline-block;padding:5px 0}.ft div:last-child p{margin:0}footer{padding-bottom:88px!important}
+}
+</style>
+<script>{
+const $=i=>document.getElementById(i),rp=n=>'Rp'+n.toLocaleString('id-ID'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const chili=(c,d)=>`<path d="M-52 8C-30 32 22 30 54-14 20 6-18 2-38-12-52-18-60-4-52 8z" fill="${c}"/><path d="M-40 6C-16 18 14 14 34 0" stroke="#fff" stroke-width="4" opacity=".4" fill="none" stroke-linecap="round"/><path d="M-50-6q-14-8-20-20" stroke="${d}" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+const B={rawit:['Cabai rawit','#ff5a1f',`<g transform="scale(.72)">${chili('#ff6a1f','#3fae5a')}</g>`],merah:['Cabai merah','#d8231a',chili('#e2281c','#3fae5a')],hijau:['Cabai hijau','#6faa2c',chili('#7cc242','#2c7a3a')],
+bawang:['Bawang merah','#c04a7c','<path d="M0-40C6-22 34-18 34 8S14 36 0 36-34 30-34 8-6-22 0-40z" fill="#c2477f"/><path d="M0-34C-14-8-14 14-4 34M0-34C14-8 14 14 6 34" stroke="#f4b3cf" stroke-width="4" fill="none"/>'],
+tomat:['Tomat','#e8452c','<circle r="34" fill="#f04a30"/><path d="M0-22l7-12 5 12 14 0-12 9 4 13-14-7-14 7 4-13-12-9 14 0z" fill="#2c8a45" transform="translate(-2 -6) scale(.8)"/><circle cx="-14" cy="8" r="6" fill="#fff" opacity=".45"/>'],
+terasi:['Terasi','#7a3b26','<path d="M-34-8L0-24 34-8 0 10z" fill="#a4583a"/><path d="M-34-8L0 10V34L-34 16z" fill="#7a3b26"/><path d="M34-8L0 10V34L34 16z" fill="#5f2b1b"/>'],
+serai:['Serai','#b9c46a','<path d="M-58 14L40-22 62-20 44-8-54 28z" fill="#cfe08a"/><path d="M-58 14L-20 0-16 14-54 28z" fill="#f6eed2"/><path d="M-50 21L48-15" stroke="#7fa548" stroke-width="4"/>'],
+nanas:['Nanas','#f5b92e','<path d="M0-36A36 36 0 1 1-1-36zM0-11A11 11 0 1 0 1-11z" fill="#ffd23e" fill-rule="evenodd"/><path d="M0-34V-14M0 34V14M-34 0H-14M34 0H14M-24-24L-10-10M24 24L10 10M24-24L10-10M-24 24L-10 10" stroke="#e39a10" stroke-width="4"/>'],
+kemangi:['Kemangi','#3f9a4a','<path d="M-46 14C-34-22 10-34 44-18 30 18-14 32-46 14z" fill="#3fae5a"/><path d="M-46 14C-14 4 14-6 40-16M-16 5l-4-18M4-2l10 14" stroke="#c8f2c4" stroke-width="3" fill="none"/>']};
+const P=[
+{n:'Sambal Terasi',h:3,r:['merah','tomat','terasi','bawang'],c:'#b32a1c',p:32000,f:'Gurih dan harum. Pas untuk lalapan dan ikan goreng.'},
+{n:'Sambal Bawang',h:4,r:['rawit','bawang'],c:'#ef6a2a',p:30000,f:'Pedas tajam dengan bawang renyah. Pas untuk ayam geprek.'},
+{n:'Sambal Matah',h:3,r:['rawit','bawang','serai'],c:'#d98a5a',p:36000,f:'Segar dan wangi serai. Pas untuk ikan bakar.'},
+{n:'Sambal Ijo',h:2,r:['hijau','bawang','tomat'],c:'#7fae34',p:32000,f:'Lembut dan sedikit asam. Pas untuk rendang dan telur.'},
+{n:'Sambal Nanas',h:1,r:['merah','nanas'],c:'#f0a11f',p:34000,f:'Manis segar dan ramah pemula. Pas untuk gorengan.'},
+{n:'Sambal Kemangi',h:5,r:['rawit','kemangi','tomat'],c:'#c9401f',p:34000,f:'Paling pedas, dengan aroma daun segar. Pas untuk pepes.'}];
+let S={sel:['merah','bawang','tomat'],done:false,heat:0,cart:[0,0,0,0,0,0]};
+const save=()=>window.claude?.hot?.snapshot?.(()=>S);
+// Cobek
+const spot=[[190,240],[310,206],[285,272],[395,274],[405,206]];
+const match=()=>P.map((p,i)=>({i,s:p.r.filter(x=>S.sel.includes(x)).length/new Set([...p.r,...S.sel]).size})).sort((a,b)=>b.s-a.s)[0];
+const bowl=()=>{const s=S.sel;$('isi').innerHTML=S.done?`<path d="M150 246C160 200 240 206 290 194S430 196 470 236 420 300 340 302 140 296 150 246z" fill="${P[match().i].c}"/><path d="M190 240C230 216 280 222 320 214" stroke="#fff" stroke-width="9" opacity=".3" fill="none" stroke-linecap="round"/>`+Array.from({length:34},(_,i)=>{const a=i*2.4,r=Math.sqrt(i/34);return`<ellipse cx="${312+a%1*8+Math.cos(a)*135*r}" cy="${250+Math.sin(a)*40*r}" rx="${5+i%4*2}" ry="${3+i%3*2}" fill="${B[s[i%s.length]][1]}" stroke="#fff" stroke-opacity=".35"/>`}).join(''):s.map((k,i)=>`<g transform="translate(${spot[i]}) rotate(${[-12,8,16,-20,24][i]}) scale(1.35)">${B[k][2]}</g>`).join('');
+ $('bahan').innerHTML=Object.keys(B).map(k=>`<button data-k="${k}" aria-pressed="${s.includes(k)}" ${s.length>4&&!s.includes(k)?'disabled':''}>${B[k][0]}</button>`).join('');$('go').disabled=!s.length||S.done;
+ if(S.done){const m=match(),p=P[m.i];$('res').innerHTML=`<strong>${m.s===1?'Tepat, ini':'Paling dekat dengan'} ${p.n}</strong>${p.f} <a href="#p${m.i}">Lihat produknya</a>`}else $('res').innerHTML=s.length?`<strong>${s.length} dari 5 bahan</strong>${s.map(k=>B[k][0]).join(', ')}`:'<strong>Cobeknya masih kosong</strong>Pilih minimal satu bahan.'};
+$('bahan').onclick=e=>{const k=e.target.dataset.k;if(!k||busy)return;S.sel=S.sel.includes(k)?S.sel.filter(x=>x!==k):[...S.sel,k];S.done=false;save();bowl();$('bahan').querySelector(`[data-k=${k}]`).focus({preventScroll:true})};
+let busy=false;$('go').onclick=()=>{if(busy)return;busy=true;$('cobek').classList.add('grind');setTimeout(()=>{busy=false;$('cobek').classList.remove('grind');S.done=true;S.heat=0;save();bowl();shelf()},calm?0:1600)};
+$('nol').onclick=()=>{if(busy)return;S.sel=[];S.done=false;save();bowl();shelf()};
+// Produk
+const jar=p=>`<svg viewBox="38 14 184 220" role="img" aria-label="Botol ${p.n}"><ellipse cx="130" cy="224" rx="88" ry="8" fill="#3a0d10" opacity=".2"/><path d="M66 58Q48 70 48 92V200Q48 226 74 226H186Q212 226 212 200V92Q212 70 194 58z" fill="${p.c}"/>${Array.from({length:22},(_,i)=>`<ellipse cx="${64+i*47%134}" cy="${76+i*31%138}" rx="${4+i%3*2}" ry="${3+i%2*2}" fill="${B[p.r[i%p.r.length]][1]}" stroke="#fff" stroke-opacity=".4"/>`).join('')}<path d="M62 88Q62 72 74 66V212Q62 210 62 196z" fill="#fff" opacity=".35"/><rect x="58" y="18" width="144" height="42" rx="9" fill="#7a2420"/><path d="M72 24v30M90 24v30M108 24v30M126 24v30M144 24v30M162 24v30M180 24v30" stroke="#fff" opacity=".18" stroke-width="4"/><rect x="48" y="104" width="164" height="78" fill="#fff"/><text x="130" y="136" text-anchor="middle" font-family="Paytone One,sans-serif" font-size="17" fill="#d3261a">Ulekraya</text><text x="130" y="163" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="17" fill="#3a0d10">${p.n}</text></svg>`;
+const F=[['Semua',1,5],['Ringan',1,2],['Sedang',3,3],['Pedas',4,5]],H=['','Ringan','Ringan','Sedang','Pedas','Paling pedas'];
+const shelf=()=>{const f=F[S.heat],L=P.map((p,i)=>({...p,i})).filter(p=>p.h>=f[1]&&p.h<=f[2]),hit=S.done?match().i:-1;
+ $('pedas').innerHTML=F.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===S.heat}">${x[0]}</button>`).join('');$('n').textContent=L.length+' produk';
+ $('rak').innerHTML=L.map(p=>`<article class="pr ${p.i===hit?'hit':''}" id="p${p.i}">${jar(p)}<div class="t"><h3>${p.n}</h3><div class="heat">${[1,2,3,4,5].map(k=>`<i class="${k<=p.h?'on':''}"></i>`).join('')}<span>${H[p.h]}</span></div><p>${p.f}</p><p class="bh" style="font-size:15px;margin-top:0">Bahan utama: ${p.r.map(k=>B[k][0].toLowerCase()).join(', ')}</p><div class="buy"><b>${rp(p.p)}</b><div class="q"><button data-i="${p.i}" data-d="-1" aria-label="Kurangi ${p.n}" ${S.cart[p.i]?'':'disabled'}>−</button><span>${S.cart[p.i]}</span><button data-i="${p.i}" data-d="1" aria-label="Tambah ${p.n}">+</button></div></div></div></article>`).join('')};
+$('pedas').onclick=e=>{const i=e.target.dataset.i;if(i){S.heat=+i;save();shelf();$('pedas').children[i].focus({preventScroll:true})}};
+const lines=()=>P.map((p,i)=>S.cart[i]?`${S.cart[i]} ${p.n}`:'').filter(Boolean),sum=()=>P.reduce((a,p,i)=>a+p.p*S.cart[i],0);
+const cart=()=>{const l=lines();$('isiCart').textContent=l.length?l.join(', '):'Masih kosong. Tekan tanda tambah di produk yang kamu suka.';$('tot').textContent=rp(sum());$('salin').disabled=!l.length;mini()};
+let dekat=false;const mini=()=>{const n=S.cart.reduce((a,b)=>a+b,0);$('mi').textContent=`${n} botol, ${rp(sum())}`;$('mini').hidden=!n||dekat};
+const io=new IntersectionObserver(e=>{dekat=e[0].isIntersecting;mini()});io.observe($('cart'));
+$('rak').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{i,d}=b.dataset;S.cart[i]=Math.max(0,Math.min(99,S.cart[i]+ +d));save();shelf();cart();(document.querySelector(`#p${i} [data-d="${d}"]:not(:disabled)`)||document.querySelector(`#p${i} [data-d="1"]`)).focus({preventScroll:true})};
+$('salin').onclick=async()=>{let m='Pesanan tersalin';try{await navigator.clipboard.writeText('Pesanan Ulekraya\n'+lines().join('\n')+'\nTotal '+rp(sum()))}catch{m='Tidak bisa menyalin'}$('salin').textContent=m;setTimeout(()=>$('salin').textContent='Salin pesanan',1800)};
+// Proses
+const T=[['Petik','Hari pertama','Cabai dipetik pagi hari dan disortir di kebun. Yang memar tidak ikut dikirim.',B.merah[2]],['Ulek','Hari kedua, pagi','Bahan digiling kasar dengan batu supaya serat dan bijinya tetap terasa.',B.bawang[2]],['Masak','Hari kedua, siang','Sambal dimasak dalam panci kecil dengan api rendah sampai minyaknya keluar.',B.tomat[2]],['Kemas','Hari ketiga','Botol diisi, disegel, dan diberi label bahan serta tanggal produksi.',B.kemangi[2]]];
+const step=i=>{$('tabs').innerHTML=T.map((t,k)=>`<button data-i="${k}" aria-pressed="${k===i}">${t[0]}</button>`).join('');$('step').innerHTML=`<svg viewBox="-75 -55 150 110" aria-hidden="true">${T[i][3]}</svg><div><b>${T[i][1]}</b><p style="font-size:20px">${T[i][2]}</p></div>`};
+$('tabs').onclick=e=>{const i=e.target.dataset.i;if(i){step(+i);$('tabs').children[i].focus({preventScroll:true})}};
+// Karier
+const J=[['Produksi','Juru masak produksi','Yogyakarta',['Memasak sesuai resep dan takaran','Mencatat suhu dan hasil tiap panci','Menjaga kebersihan area dapur']],['Produksi','Staf kendali mutu','Yogyakarta',['Memeriksa bahan yang datang','Menguji rasa dan segel botol','Menyusun laporan mutu harian']],['Pemasaran','Perancang konten','Hibrida',['Membuat foto dan video resep','Menyusun kalender konten','Bekerja sama dengan mitra warung']],['Pemasaran','Staf kemitraan ritel','Semarang',['Membuka kerja sama dengan toko','Memantau stok di mitra','Mengatur jadwal kunjungan']],['Operasional','Koordinator pengiriman','Yogyakarta',['Mengatur jadwal kirim ke 12 kota','Menangani keluhan pengiriman','Mengecek stok gudang']]];
+const job=f=>{$('bid').innerHTML=['Semua','Produksi','Pemasaran','Operasional'].map(x=>`<button aria-pressed="${x===f}">${x}</button>`).join('');$('jobs').innerHTML=J.filter(j=>f==='Semua'||j[0]===f).map((j,i)=>`<details class="job" ${i?'':'open'}><summary><h3>${j[1]}</h3><span>${j[2]}</span></summary><ul>${j[3].map(x=>`<li>${x}</li>`).join('')}</ul></details>`).join('')};
+$('bid').onclick=e=>{if(e.target.tagName==='BUTTON'){job(e.target.textContent);$('bid').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+const start=d=>{if(d?.cart)S={...S,...d};bowl();shelf();cart();step(0);job('Semua')};start();
+window.claude?.hot?.ready?.(start);
+}</script></body></html>
